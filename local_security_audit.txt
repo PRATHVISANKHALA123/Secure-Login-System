@@ -1,0 +1,14 @@
+=========================================
+       LOCAL SECURITY AUDIT REPORT       
+=========================================
+Scan Time        : 2026-06-15 22:26:46
+Operating System : Windows 11
+Architecture     : AMD64
+-----------------------------------------
+Firewall Status  : ENABLED (Secure)
+Password Policy  : NON-COMPLIANT (C:\Users\nikks\AppData\Local\Programs\Python\Python314\python.exe "c:/Users/nikks/Downloads/Prathvi sankhala/prince.py/vulnerability_scanner.py" characters - Too Weak)
+Software Version : Build 
+-----------------------------------------
+Network Port Scan Results (Target: 127.0.0.1):
+ -> Port 135: OPEN (Flagged for review)
+=========================================
